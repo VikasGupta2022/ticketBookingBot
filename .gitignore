@@ -1,0 +1,17 @@
+# Persistent Chrome profile (contains cookies and login sessions — NEVER commit)
+browser_profile/
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment / secrets
+.env
+*.session
+
+# OS files
+.DS_Store
+Thumbs.db
